@@ -70,22 +70,27 @@ h1, h2, h3{
 }
 nav {
     background-color: #102642;
-    padding: 18px;
+    padding: 18px 10px;
     border-bottom: 2px solid #38a5ff;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+    gap: 12px;
 }
 
 nav a {
     color: #ffffff;
     text-decoration: none;
-    margin: 0 15px;
+    margin: 5px 8px;
     font-weight: bold;
     transition: 0.3s;
+    white-space: nowrap;
 }
 
 nav a:hover {
     color: #38a5ff;
 }
-
 button, .btn {
     background-color: #168cff;
     color: white;
@@ -384,4 +389,11 @@ footer {
     color: #c0cede;
     line-height: 1.8;
     margin-bottom: 7px;
+}
+nav .resume-btn {
+    padding: 6px 10px;
+    font-size: 12px;
+    width: auto;
+    height:auto;
+    display: inline-block;
 }
